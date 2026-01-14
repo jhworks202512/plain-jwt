@@ -1,0 +1,9 @@
+[project]
+name = "jwt-pure"
+version = "0.1.0"
+description = "Pure JWT token generation and verification in Python"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pyjwt>=2.10.1",
+]
